@@ -2,7 +2,7 @@
 
 The instructions of our quiz are in a "Help" page that can be accessed from the main page.
 
-**Game instructions**
+***Game instructions***
 
 To start playing, you need to select a questionnaire. Do this by expanding the dropdown list in the main menu and choosing the one you like the best. Once selected, press start to begin the game.
 
