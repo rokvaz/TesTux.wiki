@@ -9,7 +9,7 @@ First test - getting no answers correct
 | 4  | Selecting "Leaderboard" button  | Open leaderboard page | Opened |
 | 5  | Selecting "Menu" button in "Leaderboard" page  | Open main page | Opened |
 
-First test - getting 3 answers correct
+Second test - getting 3 answers correct
 
 | Steps  | What is being done | What should happen | What happened |
 | ------------- | ------------- | ------------ | ------------ |
@@ -17,7 +17,7 @@ First test - getting 3 answers correct
 | 2  | Selecting three correct answer and ending game | Open game over page | Opened |
 | 3  | Writing username  | Send player info into database with 3 right answers | Database has been updated |
 
-Second test - testing power-ups
+Third test - testing power-ups
 
 | Steps  | What is being done | What should happen | What happened |
 | ------------- | ------------- | ------------ | ------------ |
@@ -27,7 +27,7 @@ Second test - testing power-ups
 | 4  | Using Add time powerup | Add time to timer | Time was added |
 | 5  | Using 50/50 powerup without enough score | Show prompt that there is not enough score | Showed prompt |
 
-Second test - testing help button
+Fourth test - testing help button
 
 | Steps  | What is being done | What should happen | What happened |
 | ------------- | ------------- | ------------ | ------------ |
