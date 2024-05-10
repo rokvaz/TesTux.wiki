@@ -12,7 +12,7 @@ Try to correctly answer as many questions as possible. Choosing a wrong answer w
 
 Compete with your friends to collect as many points as possible.
 
-**After the game**
+***After the game***
 
 Once you make a mistake or finish the entire quiz, the game will end and you will be prompted to enter your own nickname. This nickname will be used to display your game statistics on the leaderboard among other players.
 
@@ -20,7 +20,7 @@ You can view your post-game statistics: points earned questions answered correct
 
 Compete with your friends to get the highest leaderboard place possible.
 
-**Power-ups**
+***Power-ups***
 
 If you do now know the answer to a question or just need some extra time, you can buy an ability with your game points. Here is a full list of available abilities:
 * 50/50 - hints the user of which 2 out of 4 answers may be correct.
