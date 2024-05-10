@@ -7,7 +7,7 @@ The users can pick their preferred questionnaire and answer questions, score poi
 The system is built on nextjs using mysql as main database
 
 Our team is made up of four great people:
-Linas Jakutis IFIN-2/1
-Rokas Valiulis IFIN-2/1
-Gytis Pečiulionis IFIN-2/1
-Augustas Grigas IFIN-2/1
+* Linas Jakutis IFIN-2/1
+* Rokas Valiulis IFIN-2/1
+* Gytis Pečiulionis IFIN-2/1
+* Augustas Grigas IFIN-2/1
