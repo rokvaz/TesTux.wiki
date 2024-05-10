@@ -3,4 +3,4 @@ The quiz is played by the player until they fail a question. To assist them in a
 
 There is only one right answer at a time!
 
-The quiz gathers the questions and answers of given quiz from our phpMyAdmin database.
+The quiz gathers the questions and answers of given quiz from our database.
