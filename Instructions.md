@@ -25,4 +25,3 @@ Compete with your friends to get the highest leaderboard place possible.
 If you do now know the answer to a question or just need some extra time, you can buy an ability with your game points. Here is a full list of available abilities:
 * 50/50 - hints the user of which 2 out of 4 answers may be correct.
 * Add time - adds a few more seconds to the remaining answer time.
-* Random Ability - buys a random ability from the available ones.
