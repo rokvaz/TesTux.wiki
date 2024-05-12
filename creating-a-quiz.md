@@ -9,5 +9,6 @@ Using this system you can create a quiz/test, create questions and their answers
 <br>
 ****Only 4 answers per question with 1 of them being right is supported<br>Other combos are not recomended/supported, use them at your own risk****
 <br>
+****It is recommended that you reload the page for every new test/quiz****
 <br>
 You can disable the admin page by setting ADMIN_ON to 0 in sql database (can only be done manually)
