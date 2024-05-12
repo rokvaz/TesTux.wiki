@@ -1,4 +1,4 @@
-To craete the quiz you can either manually edit the sql database, or use the included admin page:
+To craete the quiz you can either manually edit the sql database, or use the included admin page (/admpg):
 <br>
 <br>
 ![1](https://raw.githubusercontent.com/rokvaz/rokvaz/main/readme_images/testux3.png)
